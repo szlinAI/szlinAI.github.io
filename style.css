@@ -78,3 +78,63 @@ footer {border-top: 1px solid var(--line); padding-block: 1.65rem; font-size: .9
   li {break-inside: avoid}
   h2 {break-after: avoid}
 }
+
+/* Research group pages */
+nav [aria-current="location"] {color:var(--accent);text-decoration:underline 2px;text-underline-offset:.5rem}
+.page-title {padding-block:clamp(2rem,4vw,3.6rem)}
+.page-title h1 {font-size:clamp(2.55rem,5.2vw,4.45rem);margin:.6rem 0 0}
+.content {padding-block:clamp(2rem,4vw,3.5rem) 4rem;line-height:1.65;overflow-wrap:anywhere}
+.content h2 {border:0;line-height:1.15;text-wrap:balance;padding:0;margin-bottom:1.2rem}
+.content p+p,.content .ref {margin-top:1rem}
+.content p:not(.discipline) {font-size:1.06rem}
+.content strong {font-size:1em}
+.content a:not(figure a,h2 a) {text-decoration:underline;text-decoration-color:#8bb9ba;text-underline-offset:.24em}
+.content a:hover {color:var(--ink);text-decoration-color:currentColor}
+.duo,.pair,.roster,.events,.subjects {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.65rem 4.5%}
+.duo {grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:center}
+.duo.topic {align-items:start}
+.content figure {margin:0}
+.content figure+figure {margin-top:1.6rem}
+.content figure a {display:block;cursor:zoom-in}
+.content img {width:100%;border-radius:.35rem}
+.content figcaption {font-size:.93rem;line-height:1.55;margin-top:.65rem}
+.content .pair p {margin:0}
+.illustrations {margin-top:1.5rem;gap:1rem}
+.illustrations figure+figure {margin-top:0}
+.get-started {margin-block:2.5rem 1.2rem;padding:1.7rem;background:#f0f7f7;border-left:3px solid var(--accent)}
+.jumps {display:flex;flex-wrap:wrap;gap:.65rem 1.6rem;margin:1.5rem 0 2rem;font-weight:560}
+.jumps:last-child {margin-bottom:0}
+.topic,.talks {margin-top:2.65rem;border-top:1px solid var(--line);padding-top:2.65rem;scroll-margin-top:1rem}
+.content ul {list-style:none;padding:0;margin:0}
+.content ul li {display:block;margin-top:.5rem}
+.content .subjects {gap:.5rem 2rem}
+.content .subjects li {border-left:2px solid #88babb;padding-left:.85rem}
+.content .roster {grid-template-columns:repeat(3,minmax(0,1fr))}
+.roster h3 {font-size:1.15rem;margin-bottom:.75rem}
+.feature {grid-template-columns:minmax(0,1fr) minmax(0,357px);gap:6%}
+.feature h2 {margin-top:1rem}
+.scholar {margin-bottom:2.7rem;font-weight:600;font-size:1.15rem}
+.citation {margin-top:2rem;padding-block:1.3rem;border-block:1px solid var(--line)}
+.talks {max-width:58rem}
+.talks li {grid-template-columns:4.5rem 1fr}
+.talks strong {font-size:1.1rem}
+.events {row-gap:3rem}
+.events article {display:flex;flex-direction:column}
+.events h2 {font-size:clamp(1.55rem,2.25vw,2rem);margin-top:.9rem}
+.events h2 a {color:var(--ink)}
+.events figure {margin-top:auto}
+.events img {aspect-ratio:4 / 3;object-fit:contain;background:#f1f6f6}
+.resources {max-width:49rem}
+.resources a {display:block;padding-block:.85rem;border-bottom:1px solid var(--line);font-size:1.13rem}
+@media (max-width:49rem) {
+  .duo,.pair,.events,.subjects,.content .roster {grid-template-columns:minmax(0,1fr);gap:1.45rem}
+  .duo figure {max-width:32rem;margin-inline:auto}
+  .feature figure {max-width:357px}
+  .get-started {padding:1.25rem;margin-top:1.75rem}
+  .topic,.talks {margin-top:2rem;padding-top:2rem}
+  .events img {aspect-ratio:auto}
+  .events article {margin-bottom:1.4rem}
+  .talks li {grid-template-columns:1fr;gap:.25rem}
+  .content .subjects {gap:.35rem}
+  .page-title .discipline {font-size:.7rem;letter-spacing:.08em}
+}
