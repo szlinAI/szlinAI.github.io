@@ -1,0 +1,80 @@
+:root {
+  --ink: #132b43;
+  --body: #415669;
+  --accent: #006d70;
+  --line: #d4e1e3;
+  --serif: Georgia, "Times New Roman", serif;
+}
+* {box-sizing: border-box}
+body {margin: 0; font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: var(--body)}
+h1,h2,h3,p,ol {margin: 0}
+h1,h2 {font-family: var(--serif); font-weight: 400; line-height: 1.12; letter-spacing: -.032em}
+h1,h2,h3,strong {color: var(--ink)}
+a {color: var(--accent); text-decoration: none; text-underline-offset: .25em}
+a:hover {text-decoration: underline}
+a:focus-visible {outline: 3px solid var(--accent); outline-offset: 4px}
+.skip {position: absolute; top: -10rem; background: white; padding: 1rem}
+.skip:focus {top: .5rem; left: .5rem}
+img {display: block; height: auto}
+.wrap {width: min(89%, 70rem); margin-inline: auto}
+header {border-bottom: 1px solid var(--line)}
+.masthead,nav,address,footer {display: flex; align-items: center; flex-wrap: wrap}
+.masthead,footer {justify-content: space-between; gap: 1rem; padding-block: .9rem}
+.brand img {width: 7.75rem}
+nav {gap: .25rem clamp(1rem, 2.1vw, 2rem); font-size: .95rem}
+nav a {color: var(--ink); padding: .65rem 0; white-space: nowrap}
+nav a:hover,nav [aria-current] {color: var(--accent); text-decoration: underline 2px; text-underline-offset: .5rem}
+.intro {background: linear-gradient(110deg, #f6f9fa, #eaf3f4); border-bottom: 1px solid var(--line)}
+.profile {display: grid; grid-template-columns: 1fr 27%; grid-template-rows: auto auto; column-gap: 6%; align-items: center; padding-block: clamp(2rem, 5vw, 4.5rem)}
+.identity {align-self: end}
+.discipline {display: flex; align-items: center; gap: .85rem; text-transform: uppercase; color: var(--accent); font-weight: 650; font-size: .78rem; letter-spacing: .15em}
+.discipline::before {content: ""; width: 2.5rem; border-top: 2px solid}
+h1 {font-size: clamp(3rem, 6.1vw, 5rem); margin: .75rem 0 1.6rem}
+.portrait {grid-area: 1 / 2 / 3 / 3; width: 100%; border-radius: .45rem; box-shadow: .7rem .7rem 0 #d3e8e8}
+.bio {align-self: start; font-size: clamp(1rem, 1.45vw, 1.15rem)}
+.bio p+p {margin-top: .95rem}
+strong {font-weight: 600; font-size: 1.08em}
+address {gap: .6rem 1.75rem; border-top: 1px solid #c6dadd; margin-top: 1.65rem; padding-top: 1.25rem; font-size: 1rem; font-style: normal}
+address a {display: inline-flex; align-items: center; gap: .5rem}
+svg {width: 1.2em; height: 1.2em; stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linejoin: round; stroke-linecap: round}
+.history {display: grid; grid-template-columns: 1.4fr 1fr; gap: 7%; padding-block: clamp(2.5rem, 5vw, 4.5rem)}
+h2 {font-size: clamp(1.8rem, 2.55vw, 2.25rem); padding-bottom: .95rem; border-bottom: 1px solid var(--line)}
+ol {padding: 0; list-style: none}
+li {display: grid; grid-template-columns: 3.65rem 1fr; margin-top: 1.5rem}
+.employment li {grid-template-columns: 6.6rem 1fr}
+li span {font-size: .92rem; font-variant-numeric: tabular-nums; color: var(--accent); padding-top: .1rem; font-weight: 600}
+h3 {font-size: 1.06rem; font-weight: 600}
+li p {margin-top: .18rem}
+.honors {margin-top: 2.6rem}
+footer {border-top: 1px solid var(--line); padding-block: 1.65rem; font-size: .9rem}
+@media (max-width: 68rem) {
+  .masthead {flex-direction: column; gap: .2rem}
+  nav {justify-content: center}
+  .history {gap: 5%; grid-template-columns: 1.25fr 1fr}
+  .employment li {grid-template-columns: 5.95rem 1fr}
+}
+@media (max-width: 52rem) {
+  .history {grid-template-columns: 1fr; gap: 2.6rem}
+  .profile {grid-template-columns: 1fr 29%; row-gap: 1.75rem}
+  .identity {align-self: center}
+  .portrait {grid-area: 1 / 2; box-shadow: .35rem .35rem 0 #d3e8e8}
+  .bio {grid-column: 1 / -1}
+  .discipline::before {display: none}
+  h1 {margin-bottom: 0; font-size: clamp(2.15rem, 7vw, 3.5rem); text-wrap: balance}
+  nav {column-gap: 1.1rem; font-size: .9rem}
+  .brand img {width: 6rem}
+  .discipline {font-size: .7rem; letter-spacing: .1em}
+}
+@media (max-width: 31rem) {
+  nav {gap: 0 .95rem}
+  .employment li {grid-template-columns: 1fr; gap: .2rem}
+  .profile {grid-template-columns: minmax(0,1fr) 33%; gap: 1.5rem 4%}
+  h1 {font-size: clamp(1.88rem, 8.5vw, 2.6rem)}
+  address {flex-direction: column; align-items: flex-start}
+}
+@media print {
+  header,footer,.skip {display: none}
+  .profile,.history {padding-block: 1rem}
+  li {break-inside: avoid}
+  h2 {break-after: avoid}
+}
