@@ -138,3 +138,12 @@ nav [aria-current="location"] {color:var(--accent);text-decoration:underline 2px
   .content .subjects {gap:.35rem}
   .page-title .discipline {font-size:.7rem;letter-spacing:.08em}
 }
+
+.science {
+  background: #080b25 url("/assets/research-banner.jpg") center / cover no-repeat;
+  text-align: center;
+}
+.science .page-title {padding-block: clamp(3rem, 7.7vw, 8.25rem)}
+.science h1 {color:white; text-shadow:0 2px 6px #080b25}
+.science .discipline {color:#bceae8;justify-content:center}
+.science .discipline::before {display:none}
